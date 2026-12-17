@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#F3EADF"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="160" cy="155" r="110" fill="#134E4A" opacity="0.06"/>
+  
+      <path d="M110 108 C110 82 145 80 160 96 C175 80 210 82 210 108 C210 142 198 188 188 218 C182 232 170 226 164 200 C162 190 158 190 156 200 C150 226 138 232 132 218 C122 188 110 142 110 108 Z" fill="#FFFFFF" stroke="#134E4A" stroke-width="4.5"/>
+      <circle cx="142" cy="134" r="5" fill="#134E4A"/>
+      <circle cx="178" cy="134" r="5" fill="#134E4A"/>
+      <path d="M146 152 Q160 164 174 152" fill="none" stroke="#E06D53" stroke-width="4" stroke-linecap="round"/>
+      <path d="M138 78 L148 58 L160 72 L172 58 L182 78 Z" fill="#D99B26" stroke="#134E4A" stroke-width="3" stroke-linejoin="round"/>
+    
+  <text x="160" y="294" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#134E4A">TOOTH</text>
+</svg>

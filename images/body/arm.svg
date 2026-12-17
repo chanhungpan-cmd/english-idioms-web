@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#F3EADF"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="160" cy="155" r="110" fill="#134E4A" opacity="0.06"/>
+  
+      <path d="M75 205 Q105 140 165 150 Q210 155 225 112 Q238 92 252 108 Q260 126 240 156 Q216 196 155 198 Q115 200 92 225 Z" fill="#FDE2C8" stroke="#134E4A" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M135 152 Q160 124 188 148" fill="none" stroke="#E06D53" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="242" cy="96" r="12" fill="#D99B26" opacity="0.8"/>
+      <path d="M220 72 L226 84 M255 68 L250 82 M270 96 L258 98" stroke="#D99B26" stroke-width="3.5" stroke-linecap="round"/>
+    
+  <text x="160" y="294" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#134E4A">ARM & ELBOW</text>
+</svg>

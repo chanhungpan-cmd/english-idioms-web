@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#F3EADF"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="160" cy="155" r="110" fill="#134E4A" opacity="0.06"/>
+  
+      <path d="M112 224 L112 152 Q112 138 124 138 L124 94 Q124 82 135 82 Q146 82 146 94 L146 132 L148 80 Q148 68 159 68 Q170 68 170 80 L170 132 L172 86 Q172 74 183 74 Q194 74 194 86 L194 136 L196 106 Q196 95 206 95 Q216 95 216 106 L216 176 Q216 224 172 228 L136 228 Q112 228 112 224 Z" fill="#FDE2C8" stroke="#134E4A" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M112 174 L84 146 Q74 136 84 126 Q94 118 104 128 L120 148" fill="#FDE2C8" stroke="#134E4A" stroke-width="4.5" stroke-linecap="round"/>
+      <circle cx="164" cy="176" r="14" fill="#D99B26" opacity="0.85"/>
+    
+  <text x="160" y="294" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#134E4A">HAND</text>
+</svg>

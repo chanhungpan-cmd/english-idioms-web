@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#F3EADF"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="160" cy="155" r="110" fill="#134E4A" opacity="0.06"/>
+  
+      <circle cx="160" cy="145" r="76" fill="#FDE2C8" stroke="#134E4A" stroke-width="4"/>
+      <circle cx="122" cy="158" r="18" fill="#E06D53" opacity="0.55"/>
+      <circle cx="198" cy="158" r="18" fill="#E06D53" opacity="0.55"/>
+      <path d="M132 130 Q140 122 148 130" fill="none" stroke="#134E4A" stroke-width="4" stroke-linecap="round"/>
+      <path d="M172 130 Q180 122 188 130" fill="none" stroke="#134E4A" stroke-width="4" stroke-linecap="round"/>
+      <path d="M138 175 Q160 194 182 175" fill="none" stroke="#134E4A" stroke-width="4" stroke-linecap="round"/>
+      <path d="M148 214 Q160 226 172 214" fill="none" stroke="#D99B26" stroke-width="4" stroke-linecap="round"/>
+      <path d="M160 232 L160 252 M152 240 L160 232 L168 240" fill="none" stroke="#D99B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  <text x="160" y="294" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#134E4A">CHEEK & CHIN</text>
+</svg>
