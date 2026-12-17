@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8F5E9"/>
+      <stop offset="100%" stop-color="#C8E6C9"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="260" rx="20" fill="url(#bg)"/>
+  <rect x="212" y="10" width="96" height="24" rx="12" fill="#2E7D32"/>
+  <text x="260" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">HAIR</text>
+  
+      <path d="M104 190 C92 120 116 64 160 64 C204 64 228 120 216 190 Z" fill="#8D4925" stroke="#1E293B" stroke-width="3.5"/>
+      <circle cx="160" cy="126" r="36" fill="#FFD5B4" stroke="#1E293B" stroke-width="3.5"/>
+      <path d="M142 122 Q148 116 154 122 M166 122 Q172 116 178 122" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M146 140 Q160 154 174 140" fill="none" stroke="#E06D53" stroke-width="3.5" stroke-linecap="round"/>
+      <text x="82" y="96" font-size="28">🎵</text><text x="228" y="96" font-size="28">✨</text>
+    
+  <rect x="14" y="210" width="292" height="36" rx="12" fill="#FFFFFF" fill-opacity="0.93" stroke="#2E7D32" stroke-opacity="0.25"/>
+  <text x="160" y="233" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#172B2A">Let one's hair down · 徹底放鬆</text>
+</svg>
