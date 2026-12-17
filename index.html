@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IdiomVerse — Visual English Idioms Memory Palace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-icon">🎨</span>
+        <div>
+          <div class="brand-title">IdiomVerse</div>
+          <div class="brand-sub">789 Illustrated English Idioms</div>
+        </div>
+      </div>
+
+      <nav class="mode-tabs" role="tablist">
+        <button class="mode-tab active" data-mode="gallery" role="tab">🖼️ Gallery</button>
+        <button class="mode-tab" data-mode="flashcards" role="tab">🃏 Picture Cards</button>
+        <button class="mode-tab" data-mode="quiz" role="tab">🎯 Guess Idiom</button>
+        <button class="mode-tab" data-mode="match" role="tab">🧩 Match Game</button>
+      </nav>
+
+      <div class="progress-pill" title="Mastered Idioms">
+        <span class="progress-dot"></span>
+        <span id="masteredCount">0</span> / <span id="totalCount">789</span> Mastered
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="heroSection">
+    <img src="images/hero-idioms.png" alt="IdiomVerse Illustration" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🐾 162 Animals · 🌿 78 Plants · ⚾ 397 Sports · 🧍 152 Body Parts</div>
+      <h1>See the Picture.<br />Remember the <em>Idiom</em>.</h1>
+      <p class="hero-desc">
+        Every single one of your <strong>789 English idioms</strong> comes paired with its own visual illustration, IPA, Traditional Chinese translation, and bilingual example sentence!
+      </p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" id="heroFlashBtn">🃏 Picture Flashcards</button>
+        <button class="btn btn-secondary" id="heroQuizBtn">🎯 Play Guess the Idiom</button>
+        <button class="btn btn-secondary" id="heroMatchBtn">🧩 Play Match Game</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- MODE 1: GALLERY -->
+    <section id="view-gallery" class="view active">
+      <div class="controls-bar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search 789 idioms (e.g. beaver, apple, bat, hair, hand)..." />
+        </div>
+
+        <div class="cat-pills" id="catPills">
+          <button class="cat-pill active" data-cat="all">All (789)</button>
+          <button class="cat-pill" data-cat="animals">🐾 Animals (162)</button>
+          <button class="cat-pill" data-cat="plants">🌿 Plants (78)</button>
+          <button class="cat-pill" data-cat="sports">⚾ Sports (397)</button>
+          <button class="cat-pill" data-cat="body">🧍 Body Parts (152)</button>
+        </div>
+
+        <button class="btn-chip" id="onlyUnmasteredBtn" data-active="false">Hide Mastered</button>
+      </div>
+
+      <div class="results-meta" id="resultsMeta">Showing 637 idioms</div>
+      <div class="idioms-grid" id="idiomsGrid"></div>
+      <div class="load-more-wrap">
+        <button class="btn btn-outline hidden" id="loadMoreBtn">Load More Idioms</button>
+      </div>
+    </section>
+
+    <!-- MODE 2: PICTURE FLASHCARDS -->
+    <section id="view-flashcards" class="view">
+      <div class="studio-header">
+        <div>
+          <h2>🃏 Picture-First Flashcards</h2>
+          <p class="muted">Look at the picture first! Press <kbd>Space</kbd> or click to flip &amp; hear the idiom. <kbd>←</kbd> / <kbd>→</kbd> to navigate.</p>
+        </div>
+        <div class="studio-controls">
+          <select id="fcCatFilter" class="select-control">
+            <option value="all">All Categories (789)</option>
+            <option value="animals">🐾 Animals (162)</option>
+            <option value="plants">🌿 Plants (78)</option>
+            <option value="sports">⚾ Sports (397)</option>
+            <option value="body">🧍 Body Parts (152)</option>
+          </select>
+          <button class="btn-chip" id="fcShuffleBtn">🔀 Shuffle</button>
+        </div>
+      </div>
+
+      <div class="flashcard-stage">
+        <div class="flashcard" id="flashcard" tabindex="0">
+          <div class="flashcard-face flashcard-front" id="fcFront"></div>
+          <div class="flashcard-face flashcard-back" id="fcBack"></div>
+        </div>
+      </div>
+
+      <div class="flashcard-nav">
+        <button class="btn btn-outline" id="fcPrevBtn">← Previous</button>
+        <div class="fc-counter" id="fcCounter">1 / 637</div>
+        <button class="btn btn-success" id="fcMasterBtn">✓ Mark Mastered</button>
+        <button class="btn btn-outline" id="fcNextBtn">Next →</button>
+      </div>
+    </section>
+
+    <!-- MODE 3: VISUAL QUIZ -->
+    <section id="view-quiz" class="view">
+      <div class="quiz-shell">
+        <div class="quiz-header">
+          <div>
+            <h2>🎯 Guess the Idiom</h2>
+            <p class="muted">Which English idiom matches this picture?</p>
+          </div>
+          <div class="quiz-stats">
+            <div class="stat-box"><span>🔥 Streak</span><strong id="quizStreak">0</strong></div>
+            <div class="stat-box"><span>⭐ Score</span><strong id="quizScore">0</strong></div>
+            <select id="quizCatFilter" class="select-control">
+              <option value="all">All Categories</option>
+              <option value="animals">🐾 Animals</option>
+              <option value="plants">🌿 Plants</option>
+              <option value="sports">⚾ Sports</option>
+              <option value="body">🧍 Body Parts</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="quiz-card">
+          <div class="quiz-img-frame">
+            <img id="quizImg" src="" alt="Idiom clue" />
+            <span class="quiz-cat-tag" id="quizCatTag">🐾 Animals</span>
+          </div>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-feedback" id="quizFeedback"></div>
+          <button class="btn btn-primary hidden" id="quizNextBtn">Next Picture →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODE 4: MEMORY MATCH GAME -->
+    <section id="view-match" class="view">
+      <div class="studio-header">
+        <div>
+          <h2>🧩 Picture-to-Idiom Match</h2>
+          <p class="muted">Click a picture card and its matching English idiom card to clear the board!</p>
+        </div>
+        <div class="studio-controls">
+          <select id="matchCatFilter" class="select-control">
+            <option value="all">All Categories</option>
+            <option value="animals">🐾 Animals</option>
+            <option value="plants">🌿 Plants</option>
+            <option value="sports">⚾ Sports</option>
+            <option value="body">🧍 Body Parts</option>
+          </select>
+          <button class="btn btn-primary" id="newMatchBtn">🔄 New Round</button>
+        </div>
+      </div>
+      <div class="match-status" id="matchStatus">Matches: 0 / 4 · Moves: 0</div>
+      <div class="match-grid" id="matchGrid"></div>
+    </section>
+  </main>
+
+  <!-- Idiom Spotlight Modal -->
+  <div class="modal-backdrop hidden" id="idiomModal" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>IdiomVerse · 637 Illustrated English Idioms · Notes &amp; mastery progress saved locally in your browser</p>
+  </footer>
+
+  <script src="data/idioms-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
