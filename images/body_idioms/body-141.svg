@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E3F2FD"/>
+      <stop offset="100%" stop-color="#90CAF9"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="260" rx="20" fill="url(#bg)"/>
+  <circle cx="160" cy="126" r="76" fill="#FFFFFF" fill-opacity="0.55" stroke="#42A5F5" stroke-width="3" stroke-dasharray="7 5"/>
+  
+      <path d="M104 162 Q104 134 138 132 L156 106 L180 112 L174 140 Q212 146 222 166 Q224 180 202 184 L116 184 Q104 184 104 162 Z" fill="#E06D53" stroke="#134E4A" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="106" y="178" width="116" height="10" rx="5" fill="#FFFFFF" stroke="#134E4A" stroke-width="3"/>
+    
+  <circle cx="58" cy="96" r="30" fill="#FFFFFF" stroke="#42A5F5" stroke-width="3.5"/>
+  <text x="58" y="109" text-anchor="middle" font-size="36">🩰</text>
+  <circle cx="262" cy="96" r="30" fill="#FFFFFF" stroke="#FF7043" stroke-width="3.5"/>
+  <text x="262" y="109" text-anchor="middle" font-size="36">⚡</text>
+  <rect x="206" y="10" width="102" height="24" rx="12" fill="#1565C0"/>
+  <text x="257" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">FEET &amp; TOES</text>
+  <rect x="14" y="210" width="292" height="36" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#1565C0" stroke-width="1.5" stroke-opacity="0.3"/>
+  <text x="160" y="233" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1565C0">Alert and ready for anything</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3E5F5"/>
+      <stop offset="100%" stop-color="#CE93D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="260" rx="20" fill="url(#bg)"/>
+  <circle cx="160" cy="126" r="76" fill="#FFFFFF" fill-opacity="0.55" stroke="#AB47BC" stroke-width="3" stroke-dasharray="7 5"/>
+  
+      <path d="M156 72 Q158 120 134 152 Q124 168 146 174 Q160 178 174 174 Q196 168 186 152 Q170 130 168 106" fill="#FDE2C8" stroke="#134E4A" stroke-width="4.5" stroke-linecap="round"/>
+      <ellipse cx="148" cy="162" rx="6" ry="4" fill="#134E4A"/><ellipse cx="172" cy="162" rx="6" ry="4" fill="#134E4A"/>
+    
+  <circle cx="58" cy="96" r="30" fill="#FFFFFF" stroke="#AB47BC" stroke-width="3.5"/>
+  <text x="58" y="109" text-anchor="middle" font-size="36">⚙️</text>
+  <circle cx="262" cy="96" r="30" fill="#FFFFFF" stroke="#FFB300" stroke-width="3.5"/>
+  <text x="262" y="109" text-anchor="middle" font-size="36">📚</text>
+  <rect x="206" y="10" width="102" height="24" rx="12" fill="#6A1B9A"/>
+  <text x="257" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">NOSE</text>
+  <rect x="14" y="210" width="292" height="36" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#6A1B9A" stroke-width="1.5" stroke-opacity="0.3"/>
+  <text x="160" y="233" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#6A1B9A">Working non-stop with focus</text>
+</svg>
