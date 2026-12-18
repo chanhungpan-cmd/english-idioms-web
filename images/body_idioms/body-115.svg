@@ -1,22 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#E8F5E9"/>
-      <stop offset="100%" stop-color="#A5D6A7"/>
-    </linearGradient>
+    <radialGradient id="paper" cx="50%" cy="45%" r="72%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F5ECE0"/>
+    </radialGradient>
+    <filter id="wash" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
   </defs>
-  <rect width="320" height="260" rx="20" fill="url(#bg)"/>
-  <circle cx="160" cy="126" r="76" fill="#FFFFFF" fill-opacity="0.55" stroke="#66BB6A" stroke-width="3" stroke-dasharray="7 5"/>
-  
-      <path d="M122 186 L122 134 Q122 124 130 124 L130 88 Q130 78 139 78 Q148 78 148 88 L148 118 L150 76 Q150 66 159 66 Q168 66 168 76 L168 118 L170 80 Q170 70 179 70 Q188 70 188 80 L188 122 L190 98 Q190 88 198 88 Q206 88 206 98 L206 152 Q206 188 170 190 L140 190 Q122 190 122 186 Z" fill="#FDE2C8" stroke="#134E4A" stroke-width="4" stroke-linejoin="round"/>
-      <path d="M122 150 L98 128 Q90 120 98 112 Q106 106 114 114 L126 130" fill="#FDE2C8" stroke="#134E4A" stroke-width="4"/>
-    
-  <circle cx="58" cy="96" r="30" fill="#FFFFFF" stroke="#66BB6A" stroke-width="3.5"/>
-  <text x="58" y="109" text-anchor="middle" font-size="36">🤝</text>
-  <circle cx="262" cy="96" r="30" fill="#FFFFFF" stroke="#FF7043" stroke-width="3.5"/>
-  <text x="262" y="109" text-anchor="middle" font-size="36">💛</text>
-  <rect x="206" y="10" width="102" height="24" rx="12" fill="#2E7D32"/>
-  <text x="257" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">HAND</text>
-  <rect x="14" y="210" width="292" height="36" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#2E7D32" stroke-width="1.5" stroke-opacity="0.3"/>
-  <text x="160" y="233" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2E7D32">Offering a helping hand</text>
+  <rect width="400" height="400" rx="28" fill="url(#paper)"/>
+  <rect x="12" y="12" width="376" height="376" rx="22" fill="none" stroke="#E8DCCB" stroke-width="2" stroke-dasharray="6 4"/>
+  <g filter="url(#wash)" opacity="0.50">
+    <circle cx="145" cy="155" r="88" fill="#A7F3D0"/>
+    <circle cx="255" cy="180" r="84" fill="#BAE6FD"/>
+    <circle cx="200" cy="255" r="82" fill="#FDE68A"/>
+  </g>
+  <g fill="#14B8A6" opacity="0.65"><path d="M56 64 L59 72 L67 75 L59 78 L56 86 L53 78 L45 75 L53 72 Z"/><path d="M342 74 L344.5 80.5 L351 83 L344.5 85.5 L342 92 L339.5 85.5 L333 83 L339.5 80.5 Z"/><path d="M332 326 L334.5 332 L341 334.5 L334.5 337 L332 343 L329.5 337 L323 334.5 L329.5 332 Z"/><circle cx="72" cy="332" r="4" fill="#A7F3D0"/><circle cx="58" cy="314" r="2.8" fill="#BAE6FD"/><circle cx="328" cy="128" r="3.5" fill="#BAE6FD"/></g>
+  <g stroke="#5C3A21" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- wooden staircase steps -->
+        <polygon points="180,322 180,290 230,290 230,258 280,258 280,226 336,226 336,322" fill="#E6B88A"/>
+        <!-- friend carrying stacked moving boxes + cheerful helper lending a hand -->
+        <path d="M81.0 322.0 C81.0 260.0 94.0 250.0 116.0 250.0 C138.0 250.0 151.0 260.0 151.0 322.0 Z" fill="#60A5FA"/>
+    <rect x="106.0" y="236.0" width="20" height="18" rx="6" fill="#FDE0C6"/>
+    <path d="M98.0 252.0 L116.0 266.0 L134.0 252.0" fill="#FFFDF7" stroke-width="2.6"/>
+        <circle cx="82.0" cy="199.7" r="6.0" fill="#FDE0C6"/><circle cx="150.0" cy="199.7" r="6.0" fill="#FDE0C6"/><circle cx="116.0" cy="198.0" r="34.0" fill="#FDE0C6"/><ellipse cx="98.2" cy="206.5" rx="6.0" ry="3.4" fill="#FCA5A5" stroke="none" opacity="0.7"/><ellipse cx="133.8" cy="206.5" rx="6.0" ry="3.4" fill="#FCA5A5" stroke="none" opacity="0.7"/><circle cx="104.1" cy="195.4" r="3.1" fill="#3B2314" stroke="none"/><circle cx="127.9" cy="195.4" r="3.1" fill="#3B2314" stroke="none"/><circle cx="103.2" cy="194.6" r="1.0" fill="#FFF" stroke="none"/><circle cx="127.1" cy="194.6" r="1.0" fill="#FFF" stroke="none"/><path d="M98.1 187.8 Q104.1 184.4 110.0 187.8" fill="none" stroke-width="2.0"/><path d="M122.0 187.8 Q127.9 184.4 133.8 187.8" fill="none" stroke-width="2.0"/><path d="M114.7 201.4 Q118.1 203.9 114.7 205.7" fill="none" stroke-width="1.9"/><path d="M106.7 209.1 Q116.0 218.4 125.3 209.1" fill="none"/><path d="M80.0 194.0 C82.0 152.0 150.0 152.0 152.0 194.0 C133.0 179.3 104.1 182.7 80.0 194.0 Z" fill="#5C3317"/>
+        <rect x="148" y="216" width="46" height="40" rx="5" fill="#FDE68A"/>
+        <rect x="152" y="176" width="40" height="40" rx="5" fill="#FDBA74"/>
+        <path d="M239.0 250.0 C239.0 188.0 252.0 178.0 274.0 178.0 C296.0 178.0 309.0 188.0 309.0 250.0 Z" fill="#22C55E"/>
+    <rect x="264.0" y="164.0" width="20" height="18" rx="6" fill="#FDE0C6"/>
+    <path d="M256.0 180.0 L274.0 194.0 L292.0 180.0" fill="#FFFDF7" stroke-width="2.6"/>
+        <path d="M232.0 120.0 C228.0 168.0 320.0 168.0 316.0 120.0 C308.0 80.0 240.0 80.0 232.0 120.0 Z" fill="#78492A"/><circle cx="240.0" cy="127.7" r="6.0" fill="#FDE0C6"/><circle cx="308.0" cy="127.7" r="6.0" fill="#FDE0C6"/><circle cx="274.0" cy="126.0" r="34.0" fill="#FDE0C6"/><ellipse cx="256.1" cy="134.5" rx="6.0" ry="3.4" fill="#FCA5A5" stroke="none" opacity="0.7"/><ellipse cx="291.9" cy="134.5" rx="6.0" ry="3.4" fill="#FCA5A5" stroke="none" opacity="0.7"/><circle cx="258.7" cy="123.5" r="3.1" fill="#3B2314" stroke="none"/><circle cx="282.5" cy="123.5" r="3.1" fill="#3B2314" stroke="none"/><circle cx="257.9" cy="122.6" r="1.0" fill="#FFF" stroke="none"/><circle cx="281.6" cy="122.6" r="1.0" fill="#FFF" stroke="none"/><path d="M252.8 115.8 Q258.7 112.4 264.7 115.8" fill="none" stroke-width="2.0"/><path d="M276.6 115.8 Q282.5 112.4 288.4 115.8" fill="none" stroke-width="2.0"/><path d="M272.7 129.4 Q276.1 131.9 272.7 133.7" fill="none" stroke-width="1.9"/><path d="M264.6 137.1 Q274.0 146.4 283.4 137.1" fill="none"/><path d="M240.0 118.0 Q274.0 107.3 308.0 118.0 C308.0 82.0 240.0 82.0 240.0 118.0 Z" fill="#78492A"/>
+        <path d="M242 200 L194 218" stroke="#FDE0C6" stroke-width="11"/>
+        <path d="M242 200 L194 218" stroke-width="3"/>
+        <g transform="translate(204.0,134.0) scale(0.85)"><path d="M0 14 C-16 2 -18 -12 -8 -14 C-2 -15 0 -9 0 -7 C0 -9 2 -15 8 -14 C18 -12 16 2 0 14 Z" fill="#FB7185" stroke-width="2.4"/></g>
+  </g>
 </svg>

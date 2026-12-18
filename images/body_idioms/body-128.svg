@@ -1,28 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FCE4EC"/>
-      <stop offset="100%" stop-color="#F48FB1"/>
-    </linearGradient>
+    <radialGradient id="paper" cx="50%" cy="45%" r="72%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F5ECE0"/>
+    </radialGradient>
+    <filter id="wash" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
   </defs>
-  <rect width="320" height="260" rx="20" fill="url(#bg)"/>
-  <circle cx="160" cy="126" r="76" fill="#FFFFFF" fill-opacity="0.55" stroke="#EC407A" stroke-width="3" stroke-dasharray="7 5"/>
-  
-      <g transform="rotate(-18 160 132)">
-        <circle cx="108" cy="118" r="18" fill="#FFFFFF" stroke="#134E4A" stroke-width="4"/>
-        <circle cx="108" cy="144" r="18" fill="#FFFFFF" stroke="#134E4A" stroke-width="4"/>
-        <circle cx="212" cy="118" r="18" fill="#FFFFFF" stroke="#134E4A" stroke-width="4"/>
-        <circle cx="212" cy="144" r="18" fill="#FFFFFF" stroke="#134E4A" stroke-width="4"/>
-        <rect x="108" y="120" width="104" height="22" fill="#FFFFFF" stroke="#134E4A" stroke-width="4"/>
-        <rect x="104" y="122" width="112" height="18" fill="#FFFFFF"/>
-      </g>
-    
-  <circle cx="58" cy="96" r="30" fill="#FFFFFF" stroke="#EC407A" stroke-width="3.5"/>
-  <text x="58" y="109" text-anchor="middle" font-size="36">🦴</text>
-  <circle cx="262" cy="96" r="30" fill="#FFFFFF" stroke="#FFB300" stroke-width="3.5"/>
-  <text x="262" y="109" text-anchor="middle" font-size="36">😡</text>
-  <rect x="206" y="10" width="102" height="24" rx="12" fill="#AD1457"/>
-  <text x="257" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">KNEE &amp; BONE</text>
-  <rect x="14" y="210" width="292" height="36" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#AD1457" stroke-width="1.5" stroke-opacity="0.3"/>
-  <text x="160" y="233" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#AD1457">The main cause of an argument</text>
+  <rect width="400" height="400" rx="28" fill="url(#paper)"/>
+  <rect x="12" y="12" width="376" height="376" rx="22" fill="none" stroke="#E8DCCB" stroke-width="2" stroke-dasharray="6 4"/>
+  <g filter="url(#wash)" opacity="0.50">
+    <circle cx="145" cy="155" r="88" fill="#FECACA"/>
+    <circle cx="255" cy="180" r="84" fill="#FDE68A"/>
+    <circle cx="200" cy="255" r="82" fill="#FED7AA"/>
+  </g>
+  <g fill="#EF4444" opacity="0.65"><path d="M56 64 L59 72 L67 75 L59 78 L56 86 L53 78 L45 75 L53 72 Z"/><path d="M342 74 L344.5 80.5 L351 83 L344.5 85.5 L342 92 L339.5 85.5 L333 83 L339.5 80.5 Z"/><path d="M332 326 L334.5 332 L341 334.5 L334.5 337 L332 343 L329.5 337 L323 334.5 L329.5 332 Z"/><circle cx="72" cy="332" r="4" fill="#FECACA"/><circle cx="58" cy="314" r="2.8" fill="#FDE68A"/><circle cx="328" cy="128" r="3.5" fill="#FDE68A"/></g>
+  <g stroke="#5C3A21" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- two stubborn cartoon dogs tugging fiercely on same big white bone in center -->
+        <g transform="translate(106.0,204.0) scale(1.00)"><ellipse cx="-26" cy="4" rx="10" ry="20" fill="#92400E"/><ellipse cx="26" cy="4" rx="10" ry="20" fill="#92400E"/><circle cx="0" cy="0" r="26" fill="#FDBA74"/><circle cx="-10" cy="-4" r="3.4" fill="#3B2314" stroke="none"/><circle cx="10" cy="-4" r="3.4" fill="#3B2314" stroke="none"/><ellipse cx="0" cy="6" rx="6" ry="4.5" fill="#3B2314" stroke="none"/><path d="M-8 14 Q0 20 8 14" fill="none" stroke-width="2.4"/></g>
+        <ellipse cx="92" cy="264" rx="34" ry="28" fill="#FDBA74"/>
+        <g transform="translate(294.0,204.0) scale(1.00)"><ellipse cx="-26" cy="4" rx="10" ry="20" fill="#64748B"/><ellipse cx="26" cy="4" rx="10" ry="20" fill="#64748B"/><circle cx="0" cy="0" r="26" fill="#CBD5E1"/><circle cx="-10" cy="-4" r="3.4" fill="#3B2314" stroke="none"/><circle cx="10" cy="-4" r="3.4" fill="#3B2314" stroke="none"/><ellipse cx="0" cy="6" rx="6" ry="4.5" fill="#3B2314" stroke="none"/><path d="M-8 14 Q0 20 8 14" fill="none" stroke-width="2.4"/></g>
+        <ellipse cx="308" cy="264" rx="34" ry="28" fill="#CBD5E1"/>
+        <!-- big white bone tugged in center -->
+        <g transform="translate(200.0,224.0) rotate(0) scale(1.20)"><circle cx="-26" cy="-7" r="8" fill="#FFFDF7"/><circle cx="-26" cy="7" r="8" fill="#FFFDF7"/><circle cx="26" cy="-7" r="8" fill="#FFFDF7"/><circle cx="26" cy="7" r="8" fill="#FFFDF7"/><rect x="-26" y="-6" width="52" height="12" fill="#FFFDF7" stroke="none"/><line x1="-22" y1="-6" x2="22" y2="-6"/><line x1="-22" y1="6" x2="22" y2="6"/></g>
+        <!-- angry tug sparks & dust puffs -->
+        <g transform="translate(200.0,152.0) scale(0.90)"><polygon points="4,-18 -10,2 -1,2 -6,18 11,-3 1,-3" fill="#EF4444" stroke-width="2.4"/></g>
+        <g transform="translate(200.0,286.0) scale(0.85)"><path d="M-14 10 C-22 10 -24 -2 -14 -5 C-12 -16 4 -16 8 -7 C18 -12 26 -1 18 7 C20 12 10 14 -14 10 Z" fill="#FDE8E8" stroke-width="2.6"/></g>
+  </g>
 </svg>

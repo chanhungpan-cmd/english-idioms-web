@@ -1,28 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#E3F2FD"/>
-      <stop offset="100%" stop-color="#90CAF9"/>
-    </linearGradient>
+    <radialGradient id="paper" cx="50%" cy="45%" r="72%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F5ECE0"/>
+    </radialGradient>
+    <filter id="wash" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
   </defs>
-  <rect width="320" height="260" rx="20" fill="url(#bg)"/>
-  <circle cx="160" cy="126" r="76" fill="#FFFFFF" fill-opacity="0.55" stroke="#42A5F5" stroke-width="3" stroke-dasharray="7 5"/>
-  
-      <g transform="rotate(-18 160 132)">
-        <circle cx="108" cy="118" r="18" fill="#FFFFFF" stroke="#134E4A" stroke-width="4"/>
-        <circle cx="108" cy="144" r="18" fill="#FFFFFF" stroke="#134E4A" stroke-width="4"/>
-        <circle cx="212" cy="118" r="18" fill="#FFFFFF" stroke="#134E4A" stroke-width="4"/>
-        <circle cx="212" cy="144" r="18" fill="#FFFFFF" stroke="#134E4A" stroke-width="4"/>
-        <rect x="108" y="120" width="104" height="22" fill="#FFFFFF" stroke="#134E4A" stroke-width="4"/>
-        <rect x="104" y="122" width="112" height="18" fill="#FFFFFF"/>
-      </g>
-    
-  <circle cx="58" cy="96" r="30" fill="#FFFFFF" stroke="#42A5F5" stroke-width="3.5"/>
-  <text x="58" y="109" text-anchor="middle" font-size="36">🌊</text>
-  <circle cx="262" cy="96" r="30" fill="#FFFFFF" stroke="#FF7043" stroke-width="3.5"/>
-  <text x="262" y="109" text-anchor="middle" font-size="36">😅</text>
-  <rect x="206" y="10" width="102" height="24" rx="12" fill="#1565C0"/>
-  <text x="257" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">KNEE &amp; BONE</text>
-  <rect x="14" y="210" width="292" height="36" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#1565C0" stroke-width="1.5" stroke-opacity="0.3"/>
-  <text x="160" y="233" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1565C0">Deeply busy in work</text>
+  <rect width="400" height="400" rx="28" fill="url(#paper)"/>
+  <rect x="12" y="12" width="376" height="376" rx="22" fill="none" stroke="#E8DCCB" stroke-width="2" stroke-dasharray="6 4"/>
+  <g filter="url(#wash)" opacity="0.50">
+    <circle cx="145" cy="155" r="88" fill="#FDE68A"/>
+    <circle cx="255" cy="180" r="84" fill="#FBCFE8"/>
+    <circle cx="200" cy="255" r="82" fill="#FED7AA"/>
+  </g>
+  <g fill="#F59E0B" opacity="0.65"><path d="M56 64 L59 72 L67 75 L59 78 L56 86 L53 78 L45 75 L53 72 Z"/><path d="M342 74 L344.5 80.5 L351 83 L344.5 85.5 L342 92 L339.5 85.5 L333 83 L339.5 80.5 Z"/><path d="M332 326 L334.5 332 L341 334.5 L334.5 337 L332 343 L329.5 337 L323 334.5 L329.5 332 Z"/><circle cx="72" cy="332" r="4" fill="#FDE68A"/><circle cx="58" cy="314" r="2.8" fill="#FBCFE8"/><circle cx="328" cy="128" r="3.5" fill="#FBCFE8"/></g>
+  <g stroke="#5C3A21" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- busy planner standing knee-deep in swirling sea of checklists, blueprints, coffee cups -->
+        <path d="M162.0 246.0 C162.0 194.0 178.0 184.0 200.0 184.0 C222.0 184.0 238.0 194.0 238.0 246.0 Z" fill="#14B8A6"/>
+    <rect x="190.0" y="170.0" width="20" height="18" rx="6" fill="#FDE0C6"/>
+    <path d="M182.0 186.0 L200.0 200.0 L218.0 186.0" fill="#FFFDF7" stroke-width="2.6"/>
+        <circle cx="200.0" cy="90.0" r="12.9" fill="#5C3317"/><circle cx="166.0" cy="135.7" r="6.0" fill="#FDE0C6"/><circle cx="234.0" cy="135.7" r="6.0" fill="#FDE0C6"/><circle cx="200.0" cy="134.0" r="34.0" fill="#FDE0C6"/><ellipse cx="182.2" cy="142.5" rx="6.0" ry="3.4" fill="#FCA5A5" stroke="none" opacity="0.7"/><ellipse cx="217.8" cy="142.5" rx="6.0" ry="3.4" fill="#FCA5A5" stroke="none" opacity="0.7"/><circle cx="188.1" cy="131.4" r="6.0" fill="#FFF"/><circle cx="211.9" cy="131.4" r="6.0" fill="#FFF"/><circle cx="188.1" cy="131.4" r="2.2" fill="#3B2314" stroke="none"/><circle cx="211.9" cy="131.4" r="2.2" fill="#3B2314" stroke="none"/><path d="M182.2 120.4 Q188.1 116.1 194.0 120.4" fill="none" stroke-width="2.1"/><path d="M206.0 120.4 Q211.9 116.1 217.8 120.4" fill="none" stroke-width="2.1"/><path d="M198.7 137.4 Q202.1 139.9 198.7 141.7" fill="none" stroke-width="1.9"/><path d="M189.8 151.0 Q200.0 142.5 210.2 151.0 Q200.0 155.2 189.8 151.0 Z" fill="#991B1B"/><path d="M164.0 130.0 C166.0 92.0 234.0 92.0 236.0 130.0 Q200.0 113.6 164.0 130.0 Z" fill="#5C3317"/>
+        <rect x="174" y="244" width="22" height="74" rx="5" fill="#334155"/>
+        <rect x="204" y="244" width="22" height="74" rx="5" fill="#334155"/>
+        <!-- knee-deep wave of paperwork & checklists -->
+        <path d="M56 274 Q128 252 200 274 T344 274 L344 334 L56 334 Z" fill="#FEF3C7"/>
+        <rect x="86" y="254" width="44" height="52" rx="4" transform="rotate(-14 108 280)" fill="#FFFDF7"/>
+        <rect x="266" y="254" width="44" height="52" rx="4" transform="rotate(14 288 280)" fill="#DBEAFE"/>
+        <rect x="174" y="274" width="52" height="44" rx="4" fill="#FDE68A"/>
+        <path d="M226 250 L248 250 L244 272 L230 272 Z" fill="#FB7185"/>
+        <g transform="translate(148.0,118.0) scale(0.85)"><path d="M0 -12 C7 -2 9 4 8 8 C7 13 -7 13 -8 8 C-9 4 -7 -2 0 -12 Z" fill="#60A5FA" stroke-width="2.4"/><circle cx="-2.5" cy="5" r="1.8" fill="#FFF" stroke="none"/></g>
+  </g>
 </svg>

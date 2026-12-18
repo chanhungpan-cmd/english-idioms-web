@@ -1,24 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F3E5F5"/>
-      <stop offset="100%" stop-color="#CE93D8"/>
-    </linearGradient>
+    <radialGradient id="paper" cx="50%" cy="45%" r="72%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F5ECE0"/>
+    </radialGradient>
+    <filter id="wash" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
   </defs>
-  <rect width="320" height="260" rx="20" fill="url(#bg)"/>
-  <circle cx="160" cy="126" r="76" fill="#FFFFFF" fill-opacity="0.55" stroke="#AB47BC" stroke-width="3" stroke-dasharray="7 5"/>
-  
-      <rect x="136" y="108" width="48" height="72" rx="14" fill="#FDE2C8" stroke="#134E4A" stroke-width="4"/>
-      <circle cx="160" cy="86" r="32" fill="#FDE2C8" stroke="#134E4A" stroke-width="4"/>
-      <path d="M110 180 Q160 164 210 180" fill="none" stroke="#134E4A" stroke-width="4" stroke-linecap="round"/>
-      <ellipse cx="160" cy="144" rx="14" ry="8" fill="#E06D53" opacity="0.45"/>
-    
-  <circle cx="58" cy="96" r="30" fill="#FFFFFF" stroke="#AB47BC" stroke-width="3.5"/>
-  <text x="58" y="109" text-anchor="middle" font-size="36">😣</text>
-  <circle cx="262" cy="96" r="30" fill="#FFFFFF" stroke="#FFB300" stroke-width="3.5"/>
-  <text x="262" y="109" text-anchor="middle" font-size="36">📋</text>
-  <rect x="206" y="10" width="102" height="24" rx="12" fill="#6A1B9A"/>
-  <text x="257" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">NECK &amp; THROAT</text>
-  <rect x="14" y="210" width="292" height="36" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#6A1B9A" stroke-width="1.5" stroke-opacity="0.3"/>
-  <text x="160" y="233" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#6A1B9A">An annoying headache of a task</text>
+  <rect width="400" height="400" rx="28" fill="url(#paper)"/>
+  <rect x="12" y="12" width="376" height="376" rx="22" fill="none" stroke="#E8DCCB" stroke-width="2" stroke-dasharray="6 4"/>
+  <g filter="url(#wash)" opacity="0.50">
+    <circle cx="145" cy="155" r="88" fill="#FECACA"/>
+    <circle cx="255" cy="180" r="84" fill="#FDE68A"/>
+    <circle cx="200" cy="255" r="82" fill="#FED7AA"/>
+  </g>
+  <g fill="#EF4444" opacity="0.65"><path d="M56 64 L59 72 L67 75 L59 78 L56 86 L53 78 L45 75 L53 72 Z"/><path d="M342 74 L344.5 80.5 L351 83 L344.5 85.5 L342 92 L339.5 85.5 L333 83 L339.5 80.5 Z"/><path d="M332 326 L334.5 332 L341 334.5 L334.5 337 L332 343 L329.5 337 L323 334.5 L329.5 332 Z"/><circle cx="72" cy="332" r="4" fill="#FECACA"/><circle cx="58" cy="314" r="2.8" fill="#FDE68A"/><circle cx="328" cy="128" r="3.5" fill="#FDE68A"/></g>
+  <g stroke="#5C3A21" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M137.0 332.0 C137.0 266.0 162.0 256.0 184.0 256.0 C206.0 256.0 231.0 266.0 231.0 332.0 Z" fill="#94A3B8"/>
+    <rect x="174.0" y="242.0" width="20" height="18" rx="6" fill="#FDE0C6"/>
+    <path d="M166.0 258.0 L184.0 272.0 L202.0 258.0" fill="#FFFDF7" stroke-width="2.6"/>
+        <!-- sore red glowing neck -->
+        <rect x="172" y="232" width="24" height="28" rx="6" fill="#EF4444"/>
+        <circle cx="142.0" cy="194.1" r="7.4" fill="#FDE0C6"/><circle cx="226.0" cy="194.1" r="7.4" fill="#FDE0C6"/><circle cx="184.0" cy="192.0" r="42.0" fill="#FDE0C6"/><ellipse cx="161.9" cy="202.5" rx="7.4" ry="4.2" fill="#FCA5A5" stroke="none" opacity="0.7"/><ellipse cx="206.1" cy="202.5" rx="7.4" ry="4.2" fill="#FCA5A5" stroke="none" opacity="0.7"/><path d="M163.0 184.7 L174.6 188.8 L163.0 193.0" fill="none"/><path d="M205.0 184.7 L193.4 188.8 L205.0 193.0" fill="none"/><path d="M182.4 196.2 Q186.6 199.3 182.4 201.4" fill="none" stroke-width="2.3"/><rect x="170.3" y="203.6" width="27.3" height="11.6" rx="5.2" fill="#FFF"/><line x1="171.4" y1="209.3" x2="196.6" y2="209.3" stroke-width="2.1"/><line x1="179.8" y1="203.6" x2="179.8" y2="215.1" stroke-width="1.9"/><line x1="188.2" y1="203.6" x2="188.2" y2="215.1" stroke-width="1.9"/><path d="M140.0 188.0 C142.0 138.0 226.0 138.0 228.0 188.0 C205.0 168.9 169.3 173.1 140.0 188.0 Z" fill="#5C3317"/>
+        <!-- hand massaging neck -->
+        <path d="M138 286 Q132 252 168 248" fill="none" stroke="#FDE0C6" stroke-width="12"/>
+        <path d="M138 286 Q132 252 168 248" fill="none" stroke-width="3.2"/>
+        <g transform="translate(234.0,240.0) scale(0.90)"><polygon points="4,-18 -10,2 -1,2 -6,18 11,-3 1,-3" fill="#EF4444" stroke-width="2.4"/></g>
+        <g transform="translate(134.0,236.0) scale(0.80)"><polygon points="4,-18 -10,2 -1,2 -6,18 11,-3 1,-3" fill="#F59E0B" stroke-width="2.4"/></g>
+        <g transform="translate(294, 250) rotate(14)">
+          <rect x="-22" y="-26" width="44" height="52" rx="4" fill="#FFFDF7"/>
+          <line x1="-12" y1="-12" x2="12" y2="-12" stroke-width="2.2"/>
+          <line x1="-12" y1="0" x2="10" y2="0" stroke-width="2.2"/>
+        </g>
+  </g>
 </svg>

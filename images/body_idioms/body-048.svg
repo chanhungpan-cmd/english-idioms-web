@@ -1,24 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#E0F7FA"/>
-      <stop offset="100%" stop-color="#80DEEA"/>
-    </linearGradient>
+    <radialGradient id="paper" cx="50%" cy="45%" r="72%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F5ECE0"/>
+    </radialGradient>
+    <filter id="wash" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
   </defs>
-  <rect width="320" height="260" rx="20" fill="url(#bg)"/>
-  <circle cx="160" cy="126" r="76" fill="#FFFFFF" fill-opacity="0.55" stroke="#26C6DA" stroke-width="3" stroke-dasharray="7 5"/>
-  
-      <circle cx="160" cy="126" r="54" fill="#FDE2C8" stroke="#134E4A" stroke-width="4"/>
-      <circle cx="140" cy="116" r="5" fill="#134E4A"/><circle cx="180" cy="116" r="5" fill="#134E4A"/>
-      <path d="M158 122 L154 136 L166 136" fill="none" stroke="#134E4A" stroke-width="3" stroke-linecap="round"/>
-      <path d="M138 150 Q160 168 182 150" fill="none" stroke="#E06D53" stroke-width="4" stroke-linecap="round"/>
-    
-  <circle cx="58" cy="96" r="30" fill="#FFFFFF" stroke="#26C6DA" stroke-width="3.5"/>
-  <text x="58" y="109" text-anchor="middle" font-size="36">🎵</text>
-  <circle cx="262" cy="96" r="30" fill="#FFFFFF" stroke="#FF7043" stroke-width="3.5"/>
-  <text x="262" y="109" text-anchor="middle" font-size="36">⚖️</text>
-  <rect x="206" y="10" width="102" height="24" rx="12" fill="#00695C"/>
-  <text x="257" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">FACE</text>
-  <rect x="14" y="210" width="292" height="36" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#00695C" stroke-width="1.5" stroke-opacity="0.3"/>
-  <text x="160" y="233" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#00695C">Bravely facing consequences</text>
+  <rect width="400" height="400" rx="28" fill="url(#paper)"/>
+  <rect x="12" y="12" width="376" height="376" rx="22" fill="none" stroke="#E8DCCB" stroke-width="2" stroke-dasharray="6 4"/>
+  <g filter="url(#wash)" opacity="0.50">
+    <circle cx="145" cy="155" r="88" fill="#FDE68A"/>
+    <circle cx="255" cy="180" r="84" fill="#FED7AA"/>
+    <circle cx="200" cy="255" r="82" fill="#FECDD3"/>
+  </g>
+  <g fill="#D97706" opacity="0.65"><path d="M56 64 L59 72 L67 75 L59 78 L56 86 L53 78 L45 75 L53 72 Z"/><path d="M342 74 L344.5 80.5 L351 83 L344.5 85.5 L342 92 L339.5 85.5 L333 83 L339.5 80.5 Z"/><path d="M332 326 L334.5 332 L341 334.5 L334.5 337 L332 343 L329.5 337 L323 334.5 L329.5 332 Z"/><circle cx="72" cy="332" r="4" fill="#FDE68A"/><circle cx="58" cy="314" r="2.8" fill="#FED7AA"/><circle cx="328" cy="128" r="3.5" fill="#FED7AA"/></g>
+  <g stroke="#5C3A21" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- brave resolute person standing tall facing booming brass tuba & drum -->
+        <path d="M87.0 330.0 C87.0 260.0 104.0 250.0 126.0 250.0 C148.0 250.0 165.0 260.0 165.0 330.0 Z" fill="#14B8A6"/>
+    <rect x="116.0" y="236.0" width="20" height="18" rx="6" fill="#FDE0C6"/>
+    <path d="M108.0 252.0 L126.0 266.0 L144.0 252.0" fill="#FFFDF7" stroke-width="2.6"/>
+        <circle cx="88.0" cy="193.9" r="6.6" fill="#FDE0C6"/><circle cx="164.0" cy="193.9" r="6.6" fill="#FDE0C6"/><circle cx="126.0" cy="192.0" r="38.0" fill="#FDE0C6"/><ellipse cx="106.0" cy="201.5" rx="6.6" ry="3.8" fill="#FCA5A5" stroke="none" opacity="0.7"/><ellipse cx="145.9" cy="201.5" rx="6.6" ry="3.8" fill="#FCA5A5" stroke="none" opacity="0.7"/><circle cx="112.7" cy="189.2" r="3.2" fill="#3B2314" stroke="none"/><circle cx="139.3" cy="189.2" r="3.2" fill="#3B2314" stroke="none"/><path d="M106.0 179.7 L119.4 183.5" fill="none"/><path d="M146.0 179.7 L132.7 183.5" fill="none"/><path d="M124.6 195.8 Q128.4 198.7 124.6 200.6" fill="none" stroke-width="2.1"/><line x1="117.5" y1="207.2" x2="134.6" y2="207.2"/><path d="M86.0 188.0 C88.0 142.0 164.0 142.0 166.0 188.0 C145.0 171.1 112.7 174.9 86.0 188.0 Z" fill="#5C3317"/>
+        <!-- booming brass tuba & drum on right -->
+        <g transform="translate(274, 186)">
+          <path d="M-30 24 C-30 56 26 56 26 18 L26 -30 L-10 -46 L-10 -12 L2 -12 L2 24 Z" fill="#FBBF24"/>
+          <ellipse cx="-16" cy="-42" rx="28" ry="14" transform="rotate(-24 -16 -42)" fill="#FDE047"/>
+        </g>
+        <ellipse cx="292" cy="286" rx="40" ry="28" fill="#FB7185"/>
+        <ellipse cx="292" cy="264" rx="40" ry="11" fill="#FFFDF7"/>
+        <g transform="translate(206.0,134.0) scale(1.00)" fill="#D97706"><ellipse cx="-7" cy="10" rx="6" ry="4.5" transform="rotate(-20 -7 10)"/><ellipse cx="9" cy="6" rx="6" ry="4.5" transform="rotate(-20 9 6)"/><path d="M-2 9 L-2 -14 L14 -18 L14 5" fill="none" stroke="#D97706" stroke-width="3"/><path d="M-2 -14 L14 -18 L14 -12 L-2 -8 Z" stroke="none"/></g>
+        <g transform="translate(190.0,178.0) scale(0.85)" fill="#EF4444"><ellipse cx="-7" cy="10" rx="6" ry="4.5" transform="rotate(-20 -7 10)"/><ellipse cx="9" cy="6" rx="6" ry="4.5" transform="rotate(-20 9 6)"/><path d="M-2 9 L-2 -14 L14 -18 L14 5" fill="none" stroke="#EF4444" stroke-width="3"/><path d="M-2 -14 L14 -18 L14 -12 L-2 -8 Z" stroke="none"/></g>
+        <g transform="translate(218.0,224.0) scale(0.90)" fill="#D97706"><ellipse cx="-7" cy="10" rx="6" ry="4.5" transform="rotate(-20 -7 10)"/><ellipse cx="9" cy="6" rx="6" ry="4.5" transform="rotate(-20 9 6)"/><path d="M-2 9 L-2 -14 L14 -18 L14 5" fill="none" stroke="#D97706" stroke-width="3"/><path d="M-2 -14 L14 -18 L14 -12 L-2 -8 Z" stroke="none"/></g>
+  </g>
 </svg>

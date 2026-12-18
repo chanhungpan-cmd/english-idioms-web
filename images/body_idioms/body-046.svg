@@ -1,24 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F3E5F5"/>
-      <stop offset="100%" stop-color="#CE93D8"/>
-    </linearGradient>
+    <radialGradient id="paper" cx="50%" cy="45%" r="72%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F5ECE0"/>
+    </radialGradient>
+    <filter id="wash" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
   </defs>
-  <rect width="320" height="260" rx="20" fill="url(#bg)"/>
-  <circle cx="160" cy="126" r="76" fill="#FFFFFF" fill-opacity="0.55" stroke="#AB47BC" stroke-width="3" stroke-dasharray="7 5"/>
-  
-      <circle cx="160" cy="126" r="54" fill="#FDE2C8" stroke="#134E4A" stroke-width="4"/>
-      <circle cx="140" cy="116" r="5" fill="#134E4A"/><circle cx="180" cy="116" r="5" fill="#134E4A"/>
-      <path d="M158 122 L154 136 L166 136" fill="none" stroke="#134E4A" stroke-width="3" stroke-linecap="round"/>
-      <path d="M138 150 Q160 168 182 150" fill="none" stroke="#E06D53" stroke-width="4" stroke-linecap="round"/>
-    
-  <circle cx="58" cy="96" r="30" fill="#FFFFFF" stroke="#AB47BC" stroke-width="3.5"/>
-  <text x="58" y="109" text-anchor="middle" font-size="36">😔</text>
-  <circle cx="262" cy="96" r="30" fill="#FFFFFF" stroke="#FFB300" stroke-width="3.5"/>
-  <text x="262" y="109" text-anchor="middle" font-size="36">☁️</text>
-  <rect x="206" y="10" width="102" height="24" rx="12" fill="#6A1B9A"/>
-  <text x="257" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">FACE</text>
-  <rect x="14" y="210" width="292" height="36" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#6A1B9A" stroke-width="1.5" stroke-opacity="0.3"/>
-  <text x="160" y="233" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#6A1B9A">Looking gloomy with a long face</text>
+  <rect width="400" height="400" rx="28" fill="url(#paper)"/>
+  <rect x="12" y="12" width="376" height="376" rx="22" fill="none" stroke="#E8DCCB" stroke-width="2" stroke-dasharray="6 4"/>
+  <g filter="url(#wash)" opacity="0.50">
+    <circle cx="145" cy="155" r="88" fill="#CBD5E1"/>
+    <circle cx="255" cy="180" r="84" fill="#DDD6FE"/>
+    <circle cx="200" cy="255" r="82" fill="#BAE6FD"/>
+  </g>
+  <g fill="#6366F1" opacity="0.65"><path d="M56 64 L59 72 L67 75 L59 78 L56 86 L53 78 L45 75 L53 72 Z"/><path d="M342 74 L344.5 80.5 L351 83 L344.5 85.5 L342 92 L339.5 85.5 L333 83 L339.5 80.5 Z"/><path d="M332 326 L334.5 332 L341 334.5 L334.5 337 L332 343 L329.5 337 L323 334.5 L329.5 332 Z"/><circle cx="72" cy="332" r="4" fill="#CBD5E1"/><circle cx="58" cy="314" r="2.8" fill="#DDD6FE"/><circle cx="328" cy="128" r="3.5" fill="#DDD6FE"/></g>
+  <g stroke="#5C3A21" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(200.0,92.0) scale(1.05)"><path d="M-28 12 C-38 12 -42 -4 -30 -8 C-28 -22 -8 -24 0 -14 C10 -24 30 -18 28 -4 C38 -2 36 12 26 12 Z" fill="#94A3B8"/></g>
+        <line x1="176" y1="114" x2="170" y2="136" stroke="#60A5FA" stroke-width="2.6"/>
+        <line x1="200" y1="114" x2="194" y2="136" stroke="#60A5FA" stroke-width="2.6"/>
+        <line x1="224" y1="114" x2="218" y2="136" stroke="#60A5FA" stroke-width="2.6"/>
+        <path d="M154.0 342.0 C154.0 300.0 178.0 290.0 200.0 290.0 C222.0 290.0 246.0 300.0 246.0 342.0 Z" fill="#64748B"/>
+    <rect x="190.0" y="276.0" width="20" height="18" rx="6" fill="#FDE0C6"/>
+    <path d="M182.0 292.0 L200.0 306.0 L218.0 292.0" fill="#FFFDF7" stroke-width="2.6"/>
+        <!-- exaggeratedly stretched long drooping sad face -->
+        <rect x="160" y="152" width="80" height="148" rx="40" fill="#FDE0C6"/>
+        <path d="M160 192 C160 144 240 144 240 192 Q200 174 160 192 Z" fill="#5C3317"/>
+        <circle cx="182" cy="202" r="4" fill="#3B2314" stroke="none"/>
+        <circle cx="218" cy="202" r="4" fill="#3B2314" stroke="none"/>
+        <path d="M172 190 L188 184 M228 190 L212 184" stroke-width="2.6"/>
+        <path d="M178 272 Q200 244 222 272" fill="none" stroke-width="3.6"/>
+  </g>
 </svg>

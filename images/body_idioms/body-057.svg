@@ -1,22 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#E3F2FD"/>
-      <stop offset="100%" stop-color="#90CAF9"/>
-    </linearGradient>
+    <radialGradient id="paper" cx="50%" cy="45%" r="72%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F5ECE0"/>
+    </radialGradient>
+    <filter id="wash" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
   </defs>
-  <rect width="320" height="260" rx="20" fill="url(#bg)"/>
-  <circle cx="160" cy="126" r="76" fill="#FFFFFF" fill-opacity="0.55" stroke="#42A5F5" stroke-width="3" stroke-dasharray="7 5"/>
-  
-      <path d="M96 168 Q120 116 168 124 Q202 130 214 96 Q226 82 238 96 Q244 114 224 138 Q202 168 152 168 Q124 168 108 184 Z" fill="#FDE2C8" stroke="#134E4A" stroke-width="4" stroke-linejoin="round"/>
-      <path d="M142 124 Q162 104 182 122" fill="none" stroke="#E06D53" stroke-width="4" stroke-linecap="round"/>
-    
-  <circle cx="58" cy="96" r="30" fill="#FFFFFF" stroke="#42A5F5" stroke-width="3.5"/>
-  <text x="58" y="109" text-anchor="middle" font-size="36">💰</text>
-  <circle cx="262" cy="96" r="30" fill="#FFFFFF" stroke="#FF7043" stroke-width="3.5"/>
-  <text x="262" y="109" text-anchor="middle" font-size="36">😱</text>
-  <rect x="206" y="10" width="102" height="24" rx="12" fill="#1565C0"/>
-  <text x="257" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">ARM &amp; ELBOW</text>
-  <rect x="14" y="210" width="292" height="36" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#1565C0" stroke-width="1.5" stroke-opacity="0.3"/>
-  <text x="160" y="233" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1565C0">Extremely expensive price tag</text>
+  <rect width="400" height="400" rx="28" fill="url(#paper)"/>
+  <rect x="12" y="12" width="376" height="376" rx="22" fill="none" stroke="#E8DCCB" stroke-width="2" stroke-dasharray="6 4"/>
+  <g filter="url(#wash)" opacity="0.50">
+    <circle cx="145" cy="155" r="88" fill="#FECACA"/>
+    <circle cx="255" cy="180" r="84" fill="#FDE68A"/>
+    <circle cx="200" cy="255" r="82" fill="#FED7AA"/>
+  </g>
+  <g fill="#EF4444" opacity="0.65"><path d="M56 64 L59 72 L67 75 L59 78 L56 86 L53 78 L45 75 L53 72 Z"/><path d="M342 74 L344.5 80.5 L351 83 L344.5 85.5 L342 92 L339.5 85.5 L333 83 L339.5 80.5 Z"/><path d="M332 326 L334.5 332 L341 334.5 L334.5 337 L332 343 L329.5 337 L323 334.5 L329.5 332 Z"/><circle cx="72" cy="332" r="4" fill="#FECACA"/><circle cx="58" cy="314" r="2.8" fill="#FDE68A"/><circle cx="328" cy="128" r="3.5" fill="#FDE68A"/></g>
+  <g stroke="#5C3A21" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- stunned shopper holding empty open wallet staring at tag showing arm & leg -->
+        <path d="M86.0 330.0 C86.0 266.0 104.0 256.0 126.0 256.0 C148.0 256.0 166.0 266.0 166.0 330.0 Z" fill="#60A5FA"/>
+    <rect x="116.0" y="242.0" width="20" height="18" rx="6" fill="#FDE0C6"/>
+    <path d="M108.0 258.0 L126.0 272.0 L144.0 258.0" fill="#FFFDF7" stroke-width="2.6"/>
+        <circle cx="86.0" cy="200.0" r="7.0" fill="#FDE0C6"/><circle cx="166.0" cy="200.0" r="7.0" fill="#FDE0C6"/><circle cx="126.0" cy="198.0" r="40.0" fill="#FDE0C6"/><ellipse cx="105.0" cy="208.0" rx="7.0" ry="4.0" fill="#FCA5A5" stroke="none" opacity="0.7"/><ellipse cx="147.0" cy="208.0" rx="7.0" ry="4.0" fill="#FCA5A5" stroke="none" opacity="0.7"/><circle cx="112.0" cy="195.0" r="7.0" fill="#FFF"/><circle cx="140.0" cy="195.0" r="7.0" fill="#FFF"/><circle cx="112.0" cy="195.0" r="2.6" fill="#3B2314" stroke="none"/><circle cx="140.0" cy="195.0" r="2.6" fill="#3B2314" stroke="none"/><path d="M105.0 182.0 Q112.0 177.0 119.0 182.0" fill="none" stroke-width="2.5"/><path d="M133.0 182.0 Q140.0 177.0 147.0 182.0" fill="none" stroke-width="2.5"/><path d="M124.5 202.0 Q128.5 205.0 124.5 207.0" fill="none" stroke-width="2.2"/><path d="M114.0 218.0 Q126.0 208.0 138.0 218.0 Q126.0 223.0 114.0 218.0 Z" fill="#991B1B"/><path d="M84.0 194.0 C86.0 146.0 166.0 146.0 168.0 194.0 C146.0 176.0 112.0 180.0 84.0 194.0 Z" fill="#5C3317"/>
+        <!-- empty open wallet -->
+        <rect x="86" y="276" width="56" height="36" rx="6" fill="#92400E"/>
+        <path d="M88 276 L138 260 L146 276 Z" fill="#B45309"/>
+        <!-- huge hanging price tag with cartoon arm and leg icons (no text/numbers!) -->
+        <g transform="translate(274, 206)">
+          <line x1="0" y1="-108" x2="0" y2="-66" stroke="#94A3B8" stroke-width="3"/>
+          <polygon points="-44,-66 44,-66 54,-46 54,68 -54,68 -54,-46" fill="#FEF3C7"/>
+          <circle cx="0" cy="-50" r="6" fill="#FFFDF7"/>
+          <!-- tiny cartoon flexing arm inside tag -->
+          <path d="M-32 -8 C-14 -14 -4 -4 -4 -26 C-4 -34 8 -34 8 -22 C8 -2 0 12 -32 8 Z" fill="#FDE0C6"/>
+          <!-- tiny cartoon leg/shoe inside tag -->
+          <path d="M12 -18 L24 -18 L24 22 L38 22 L38 34 L12 34 Z" fill="#FDBA74"/>
+          <line x1="-34" y1="46" x2="34" y2="46" stroke="#F59E0B" stroke-width="3"/>
+        </g>
+        <g transform="translate(172.0,166.0) scale(0.90)"><path d="M0 -12 C7 -2 9 4 8 8 C7 13 -7 13 -8 8 C-9 4 -7 -2 0 -12 Z" fill="#60A5FA" stroke-width="2.4"/><circle cx="-2.5" cy="5" r="1.8" fill="#FFF" stroke="none"/></g>
+  </g>
 </svg>

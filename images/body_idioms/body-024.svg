@@ -1,26 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#E8F5E9"/>
-      <stop offset="100%" stop-color="#A5D6A7"/>
-    </linearGradient>
+    <radialGradient id="paper" cx="50%" cy="45%" r="72%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F5ECE0"/>
+    </radialGradient>
+    <filter id="wash" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
   </defs>
-  <rect width="320" height="260" rx="20" fill="url(#bg)"/>
-  <circle cx="160" cy="126" r="76" fill="#FFFFFF" fill-opacity="0.55" stroke="#66BB6A" stroke-width="3" stroke-dasharray="7 5"/>
-  
-      <circle cx="160" cy="126" r="54" fill="#FDE2C8" stroke="#134E4A" stroke-width="4"/>
-      <circle cx="128" cy="136" r="14" fill="#E06D53" opacity="0.6"/>
-      <circle cx="192" cy="136" r="14" fill="#E06D53" opacity="0.6"/>
-      <circle cx="142" cy="116" r="4" fill="#134E4A"/><circle cx="178" cy="116" r="4" fill="#134E4A"/>
-      <path d="M144 148 Q160 162 176 148" fill="none" stroke="#134E4A" stroke-width="3.5" stroke-linecap="round"/>
-      <path d="M146 176 Q160 188 174 176" fill="none" stroke="#D99B26" stroke-width="4.5" stroke-linecap="round"/>
-    
-  <circle cx="58" cy="96" r="30" fill="#FFFFFF" stroke="#66BB6A" stroke-width="3.5"/>
-  <text x="58" y="109" text-anchor="middle" font-size="36">☀️</text>
-  <circle cx="262" cy="96" r="30" fill="#FFFFFF" stroke="#FF7043" stroke-width="3.5"/>
-  <text x="262" y="109" text-anchor="middle" font-size="36">⬆️</text>
-  <rect x="206" y="10" width="102" height="24" rx="12" fill="#2E7D32"/>
-  <text x="257" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">CHEEK &amp; CHIN</text>
-  <rect x="14" y="210" width="292" height="36" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#2E7D32" stroke-width="1.5" stroke-opacity="0.3"/>
-  <text x="160" y="233" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2E7D32">Lifting chin up with courage</text>
+  <rect width="400" height="400" rx="28" fill="url(#paper)"/>
+  <rect x="12" y="12" width="376" height="376" rx="22" fill="none" stroke="#E8DCCB" stroke-width="2" stroke-dasharray="6 4"/>
+  <g filter="url(#wash)" opacity="0.50">
+    <circle cx="145" cy="155" r="88" fill="#FEF08A"/>
+    <circle cx="255" cy="180" r="84" fill="#FDE68A"/>
+    <circle cx="200" cy="255" r="82" fill="#FDBA74"/>
+  </g>
+  <g fill="#F59E0B" opacity="0.65"><path d="M56 64 L59 72 L67 75 L59 78 L56 86 L53 78 L45 75 L53 72 Z"/><path d="M342 74 L344.5 80.5 L351 83 L344.5 85.5 L342 92 L339.5 85.5 L333 83 L339.5 80.5 Z"/><path d="M332 326 L334.5 332 L341 334.5 L334.5 337 L332 343 L329.5 337 L323 334.5 L329.5 332 Z"/><circle cx="72" cy="332" r="4" fill="#FEF08A"/><circle cx="58" cy="314" r="2.8" fill="#FDE68A"/><circle cx="328" cy="128" r="3.5" fill="#FDE68A"/></g>
+  <g stroke="#5C3A21" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- grey rain cloud on left + golden sunbeam on right -->
+        <g transform="translate(112.0,108.0) scale(1.10)"><path d="M-28 12 C-38 12 -42 -4 -30 -8 C-28 -22 -8 -24 0 -14 C10 -24 30 -18 28 -4 C38 -2 36 12 26 12 Z" fill="#CBD5E1"/></g>
+        <line x1="88" y1="130" x2="80" y2="154" stroke="#60A5FA" stroke-width="2.6"/>
+        <line x1="112" y1="130" x2="104" y2="154" stroke="#60A5FA" stroke-width="2.6"/>
+        <line x1="136" y1="130" x2="128" y2="154" stroke="#60A5FA" stroke-width="2.6"/>
+        <!-- sunbeam -->
+        <circle cx="306" cy="96" r="28" fill="#FDE047"/>
+        <polygon points="292,120 185,220 250,245" fill="#FEF08A" stroke="none" opacity="0.55"/>
+        <!-- optimistic person lifting chin proudly upward -->
+        <path d="M149.0 334.0 C149.0 270.0 173.0 260.0 195.0 260.0 C217.0 260.0 241.0 270.0 241.0 334.0 Z" fill="#38BDF8"/>
+    <rect x="185.0" y="246.0" width="20" height="18" rx="6" fill="#FDE0C6"/>
+    <path d="M177.0 262.0 L195.0 276.0 L213.0 262.0" fill="#FFFDF7" stroke-width="2.6"/>
+        <g transform="rotate(-16 198.0 200.0)"><circle cx="156.0" cy="202.1" r="7.4" fill="#FDE0C6"/><circle cx="240.0" cy="202.1" r="7.4" fill="#FDE0C6"/><circle cx="198.0" cy="200.0" r="42.0" fill="#FDE0C6"/><ellipse cx="175.9" cy="210.5" rx="7.4" ry="4.2" fill="#FCA5A5" stroke="none" opacity="0.7"/><ellipse cx="220.1" cy="210.5" rx="7.4" ry="4.2" fill="#FCA5A5" stroke="none" opacity="0.7"/><circle cx="183.3" cy="196.8" r="3.8" fill="#3B2314" stroke="none"/><circle cx="212.7" cy="196.8" r="3.8" fill="#3B2314" stroke="none"/><circle cx="182.2" cy="195.8" r="1.3" fill="#FFF" stroke="none"/><circle cx="211.6" cy="195.8" r="1.3" fill="#FFF" stroke="none"/><path d="M176.0 187.4 Q183.3 183.2 190.7 187.4" fill="none" stroke-width="2.5"/><path d="M205.3 187.4 Q212.7 183.2 220.0 187.4" fill="none" stroke-width="2.5"/><path d="M196.4 204.2 Q200.6 207.3 196.4 209.4" fill="none" stroke-width="2.3"/><path d="M186.4 213.7 Q198.0 225.2 209.6 213.7" fill="none"/><path d="M154.0 196.0 C156.0 146.0 240.0 146.0 242.0 196.0 C219.0 176.9 183.3 181.1 154.0 196.0 Z" fill="#6B4226"/></g>
+        <path d="M236 226 L264 198" fill="none" stroke="#F59E0B" stroke-width="3.5"/>
+        <polyline points="252,196 264,198 262,210" fill="none" stroke="#F59E0B" stroke-width="3.5"/>
+  </g>
 </svg>
