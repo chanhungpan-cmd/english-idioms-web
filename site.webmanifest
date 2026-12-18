@@ -1,0 +1,24 @@
+{
+  "name": "IdiomVerse — Visual English Idioms Memory Palace",
+  "short_name": "IdiomVerse",
+  "description": "Learn English idioms with illustrations, flashcards, quizzes, and games.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdfbf7",
+  "theme_color": "#134e4a",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
